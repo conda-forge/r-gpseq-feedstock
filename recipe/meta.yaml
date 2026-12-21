@@ -3,14 +3,14 @@
 
 package:
   name: r-gpseq
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:     {{ cran_mirror }}/src/contrib/Archive/GPseq/GPseq_{{ version }}.tar.gz
   sha256: 5121b6a4723efbe91a6a86074a100c383257a1ee2628e9d9be574c4c888bbd4c
 
 build:
-  number: 1007
+  number: 1008
   noarch: generic
   rpaths:
     - lib/R/lib/
